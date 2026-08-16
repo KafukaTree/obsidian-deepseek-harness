@@ -1,0 +1,10 @@
+{
+  "id": "deepseek-harness",
+  "name": "DeepSeek Harness",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "A native Obsidian knowledge companion backed by a local DeepSeek Harness runtime.",
+  "author": "Shaobowen",
+  "authorUrl": "https://github.com/KafukaTree",
+  "isDesktopOnly": true
+}

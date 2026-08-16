@@ -1,0 +1,9 @@
+node_modules/
+*.log
+*.zip
+.DS_Store
+.obsidian/
+.sandbox/
+coverage/
+
+# Keep production artifacts in dist/ under version control.
